@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizont House | Luxury Real Estate & Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hh-navy': '#265b6a',
+                        'hh-gold': '#c1a15a',
+                        'hh-dark': '#0a1a1e',
+                        'hh-light': '#faf9f6',
+                        'hh-accent': '#e5dfd3',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(10, 26, 30, 0.4), rgba(10, 26, 30, 0.9)); }
+        .card-shadow:hover { box-shadow: 0 30px 60px -12px rgba(38, 91, 106, 0.25); transform: translateY(-5px); }
+        .img-zoom { overflow: hidden; }
+        .img-zoom img { transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+        .img-zoom:hover img { transform: scale(1.1); }
+        .transition-all { transition: all 0.5s ease; }
+    </style>
+</head>
+<body class="bg-hh-light text-hh-dark font-sans leading-relaxed">
+
+    <!-- NAVEGACIÓN -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-hh-accent/30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="h-14 w-14 bg-white rounded-full flex items-center justify-center p-1 border border-hh-accent shadow-inner overflow-hidden">
+                    <svg viewBox="0 0 500 500" class="w-full h-full">
+                        <circle cx="250" cy="250" r="230" fill="none" stroke="#c1a15a" stroke-width="8"/>
+                        <path d="M250 120 L380 230 L120 230 Z" fill="#c1a15a"/>
+                        <rect x="120" y="245" width="260" height="15" fill="#265b6a"/>
+                        <rect x="135" y="270" width="230" height="15" fill="#c1a15a"/>
+                        <rect x="120" y="295" width="260" height="15" fill="#265b6a"/>
+                        <text x="250" y="400" font-family="Arial" font-weight="bold" font-size="68" text-anchor="middle" fill="#265b6a">HORIZON</text>
+                        <text x="250" y="465" font-family="Arial" font-weight="bold" font-size="58" text-anchor="middle" fill="#265b6a" letter-spacing="10">HOUSE</text>
+                    </svg>
+                </div>
+                <div class="hidden sm:block">
+                    <h1 class="font-serif text-xl font-bold text-hh-navy leading-none">HORIZONT HOUSE</h1>
+                    <p class="text-[8px] uppercase tracking-[0.4em] text-hh-gold font-bold">Real Estate & Design</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 text-[10px] font-bold uppercase tracking-widest text-hh-navy">
+                <a href="#inicio" class="hover:text-hh-gold transition">Inicio</a>
+                <a href="#proceso" class="hover:text-hh-gold transition">Método</a>
+                <a href="#servicios" class="hover:text-hh-gold transition">Servicios</a>
+                <a href="#catalogo" class="hover:text-hh-gold transition">Catálogo</a>
+                <a href="#testimonios" class="hover:text-hh-gold transition">Opiniones</a>
+                <a href="#contacto" class="bg-hh-navy text-white px-6 py-2.5 hover:bg-hh-gold transition shadow-md">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1920&q=80" 
+             alt="Salón de Lujo" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 text-center px-6 max-w-5xl">
+            <p class="text-hh-gold text-xs uppercase tracking-[0.8em] mb-8 font-bold">Inmobiliaria & Diseño de Interiores</p>
+            <h2 class="font-serif text-5xl md:text-8xl text-white mb-10 leading-tight">Espacios que narran <span class="italic font-light">tu historia.</span></h2>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#catalogo" class="bg-hh-gold text-white px-10 py-4 uppercase text-[10px] font-bold tracking-widest hover:bg-white hover:text-hh-navy transition shadow-2xl">Ver Propiedades</a>
+                <a href="#proceso" class="border border-white/30 text-white px-10 py-4 uppercase text-[10px] font-bold tracking-widest hover:bg-white/10 transition">Nuestro Método</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTADÍSTICAS RÁPIDAS -->
+    <section class="py-16 bg-hh-navy text-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="font-serif text-4xl text-hh-gold font-bold">120+</p>
+                <p class="text-[10px] uppercase tracking-widest text-white/60 mt-2">Propiedades Vendidas</p>
+            </div>
+            <div>
+                <p class="font-serif text-4xl text-hh-gold font-bold">15</p>
+                <p class="text-[10px] uppercase tracking-widest text-white/60 mt-2">Años de Historia</p>
+            </div>
+            <div>
+                <p class="font-serif text-4xl text-hh-gold font-bold">98%</p>
+                <p class="text-[10px] uppercase tracking-widest text-white/60 mt-2">Clientes Satisfechos</p>
+            </div>
+            <div>
+                <p class="font-serif text-4xl text-hh-gold font-bold">24k</p>
+                <p class="text-[10px] uppercase tracking-widest text-white/60 mt-2">m² Diseñados</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MÉTODO / PROCESO -->
+    <section id="proceso" class="py-24 px-6 bg-white overflow-hidden border-b border-hh-accent/20">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=80" 
+                         alt="Diseño de interiores" class="rounded-lg shadow-2xl">
+                    <div class="absolute -bottom-10 -right-10 bg-hh-gold p-8 text-white hidden lg:block shadow-xl">
+                        <p class="font-serif text-3xl italic">"Calidad <br> sobre cantidad"</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-serif text-5xl text-hh-navy mb-8 italic">Nuestro Proceso Creativo</h2>
+                    <div class="space-y-10">
+                        <div class="flex gap-6">
+                            <span class="font-serif text-4xl text-hh-accent">01</span>
+                            <div>
+                                <h4 class="font-bold text-hh-navy uppercase text-xs tracking-widest mb-2">Visión & Análisis</h4>
+                                <p class="text-gray-500 text-sm">Escuchamos tus necesidades para encontrar la propiedad ideal o diseñar el espacio perfecto.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <span class="font-serif text-4xl text-hh-accent">02</span>
+                            <div>
+                                <h4 class="font-bold text-hh-navy uppercase text-xs tracking-widest mb-2">Concepto Curado</h4>
+                                <p class="text-gray-500 text-sm">Presentamos una propuesta de diseño o inversión basada en exclusividad y plusvalía.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <span class="font-serif text-4xl text-hh-accent">03</span>
+                            <div>
+                                <h4 class="font-bold text-hh-navy uppercase text-xs tracking-widest mb-2">Entrega Legacy</h4>
+                                <p class="text-gray-500 text-sm">Gestionamos cada detalle técnico y estético para que solo te preocupes por disfrutar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-24 bg-hh-light px-6">
+        <div class="max-w-7xl mx-auto text-center mb-20">
+            <h2 class="font-serif text-5xl text-hh-navy mb-4 italic text-center">Servicios Boutique</h2>
+            <div class="w-20 h-1 bg-hh-gold mx-auto mb-4"></div>
+            <p class="text-hh-gold text-xs uppercase tracking-[0.4em] font-bold">Diseñados para un estilo de vida superior</p>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-12 text-center card-shadow transition-all border border-hh-accent/20">
+                <i class="fas fa-landmark text-4xl text-hh-navy mb-8"></i>
+                <h3 class="font-serif text-2xl mb-4 italic">Real Estate Luxury</h3>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Venta y renta de propiedades exclusivas en las zonas de mayor prestigio del país.</p>
+            </div>
+            <div class="bg-white p-12 text-center card-shadow transition-all border border-hh-navy/20">
+                <i class="fas fa-couch text-4xl text-hh-navy mb-8"></i>
+                <h3 class="font-serif text-2xl mb-4 italic">Interior Design</h3>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Proyectos integrales de decoración y arquitectura de interiores hechos a la medida.</p>
+            </div>
+            <div class="bg-white p-12 text-center card-shadow transition-all border border-hh-accent/20">
+                <i class="fas fa-briefcase text-4xl text-hh-navy mb-8"></i>
+                <h3 class="font-serif text-2xl mb-4 italic">Asset Management</h3>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Asesoría estratégica para maximizar el valor y rendimiento de su patrimonio inmobiliario.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO COMPLETO -->
+    <section id="catalogo" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-5xl text-hh-navy mb-4 italic">Catálogo Exclusivo</h2>
+                <p class="text-hh-gold text-xs uppercase tracking-[0.4em] font-bold">Curaduría de Inmuebles y Proyectos</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Propiedad 1 -->
+                <div class="bg-white card-shadow transition-all flex flex-col group border border-gray-100">
+                    <div class="img-zoom relative h-72">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800" alt="Residencia" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-hh-navy/90 text-white text-[9px] px-3 py-1 font-bold uppercase tracking-widest">En Venta</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-hh-navy mb-1 italic">Casa del Bosque</h3>
+                        <p class="text-hh-gold text-[10px] uppercase font-bold tracking-widest mb-6">San Ángel, CDMX</p>
+                        <div class="flex gap-6 py-4 border-y border-hh-accent/30 text-gray-400 mb-6">
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-bed"></i> 4</div>
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-bath"></i> 3.5</div>
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-expand"></i> 450m²</div>
+                        </div>
+                        <button class="w-full border border-hh-navy text-hh-navy py-3 text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-hh-navy hover:text-white transition">Solicitar Detalles</button>
+                    </div>
+                </div>
+
+                <!-- Propiedad 2 (DISEÑO) -->
+                <div class="bg-white card-shadow transition-all flex flex-col group border border-gray-100">
+                    <div class="img-zoom relative h-72">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800" alt="Diseño" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-hh-gold text-white text-[9px] px-3 py-1 font-bold uppercase tracking-widest">Proyecto Diseño</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-hh-navy mb-1 italic">Penthouse Polanco</h3>
+                        <p class="text-hh-gold text-[10px] uppercase font-bold tracking-widest mb-6">Interiorismo Integral</p>
+                        <p class="text-gray-500 text-xs font-light italic mb-8 leading-relaxed">Remodelación completa inspirada en el minimalismo cálido europeo.</p>
+                        <button class="w-full border border-hh-gold text-hh-gold py-3 text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-hh-gold hover:text-white transition">Ver Galería</button>
+                    </div>
+                </div>
+
+                <!-- Propiedad 3 -->
+                <div class="bg-white card-shadow transition-all flex flex-col group border border-gray-100">
+                    <div class="img-zoom relative h-72">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800" alt="Loft" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-hh-navy text-white text-[9px] px-3 py-1 font-bold uppercase tracking-widest">Exclusiva</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-hh-navy mb-1 italic">Loft Condesa</h3>
+                        <p class="text-hh-gold text-[10px] uppercase font-bold tracking-widest mb-6">Condesa, CDMX</p>
+                        <div class="flex gap-6 py-4 border-y border-hh-accent/30 text-gray-400 mb-6">
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-bed"></i> 2</div>
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-bath"></i> 2</div>
+                            <div class="flex items-center gap-2 text-xs"><i class="fas fa-expand"></i> 190m²</div>
+                        </div>
+                        <button class="w-full border border-hh-navy text-hh-navy py-3 text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-hh-navy hover:text-white transition">Solicitar Visita</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="#contacto" class="text-hh-gold text-[10px] font-bold uppercase tracking-widest border-b border-hh-gold pb-2 hover:text-hh-navy hover:border-hh-navy transition">Consultar Private Listings</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="py-24 bg-hh-dark text-white px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <i class="fas fa-quote-left text-hh-gold text-5xl mb-10 opacity-30"></i>
+            <div class="space-y-8">
+                <p class="font-serif text-3xl md:text-4xl italic font-light leading-relaxed">
+                    "Horizont House no solo encontró mi casa, crearon un hogar que superó cualquier expectativa. Su atención al detalle en el diseño es sencillamente magistral."
+                </p>
+                <div>
+                    <p class="font-bold text-hh-gold uppercase tracking-[0.3em] text-[10px]">Elena Martínez</p>
+                    <p class="text-white/40 text-[9px] uppercase tracking-widest mt-1 italic">Propietaria de Villa Serena</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO & MAPA -->
+    <section id="contacto" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div>
+                <h2 class="font-serif text-5xl text-hh-navy mb-4 italic">Inicie su Visión</h2>
+                <p class="text-gray-500 mb-12 font-light italic">Visítenos en nuestras oficinas o solicite una consulta privada.</p>
+                
+                <div class="space-y-8 mb-12">
+                    <div class="flex items-start gap-6">
+                        <i class="fas fa-map-marker-alt text-hh-gold mt-1"></i>
+                        <div>
+                            <h5 class="font-bold text-hh-navy text-xs uppercase tracking-widest mb-1 italic">Sede Central</h5>
+                            <p class="text-gray-500 text-sm">Av. de la Reforma 2500, Lomas de Chapultepec, CDMX.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <i class="fas fa-phone-alt text-hh-gold mt-1"></i>
+                        <div>
+                            <h5 class="font-bold text-hh-navy text-xs uppercase tracking-widest mb-1 italic">Directo</h5>
+                            <p class="text-gray-500 text-sm">+52 (55) 8900 4500</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-64 bg-hh-accent rounded-lg overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-700 shadow-inner">
+                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800')] bg-cover bg-center opacity-40"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="p-3 bg-white rounded-full shadow-2xl">
+                            <i class="fas fa-map-pin text-hh-navy text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="bg-hh-light p-10 rounded-lg shadow-sm border border-hh-accent/30 space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-[9px] font-bold uppercase text-hh-navy tracking-widest italic">Nombre</label>
+                        <input type="text" class="w-full bg-white border border-hh-accent/50 p-3 text-sm outline-none focus:border-hh-gold transition">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[9px] font-bold uppercase text-hh-navy tracking-widest italic">WhatsApp</label>
+                        <input type="text" class="w-full bg-white border border-hh-accent/50 p-3 text-sm outline-none focus:border-hh-gold transition">
+                    </div>
+                </div>
